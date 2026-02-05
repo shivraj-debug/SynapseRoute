@@ -1,0 +1,6 @@
+LangChain is a framework used to build LLM applications using chains and agents.
+FAISS is a library used for similarity search in vector databases.
+Tavily provides a web search API for AI applications.
+LangSmith is used to trace and debug LangChain workflows.
+Multi-agent systems divide tasks among multiple specialized agents.
+Flask is a Python backend framework used to build APIs and web apps.
